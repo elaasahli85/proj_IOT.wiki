@@ -90,16 +90,5 @@ Bouton  :  D7 ──► bouton ──► GND   (pull-up interne activée)
 
 ---
 
-## 📚 7. Pour aller plus loin
-
-| Page | Contenu |
-|:--|:--|
-| 🏠 [Accueil](Home) | Présentation générale du projet |
-| 💻 [Programme Arduino et MQTT](Code-et-MQTT) | Code embarqué et communication |
-| 📊 [Flow et dashboard Node-RED](Node-RED) | Supervision et gestion des alarmes |
-| 🧪 [Tests et résultats](Tests-et-resultats) | Vérification du fonctionnement |
-| 🚀 [Intégration et perspectives](Integration-et-perspectives) | Limites et améliorations possibles |
-
----
 
 *Projet pédagogique : cycle ingénieur ISIS*
