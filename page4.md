@@ -44,16 +44,5 @@ return msg;
 <p><img src="https://claude.ai/chat/images/dashboard.png" alt="Dashboard Node-RED"></p>
 <p><em>Figure 2 : Interface de supervision du système.</em></p>
 <p>Le dashboard affiche l'évolution du BPM (graphique), la cadence envoyée à la LED, l'état de l'alarme, et permet d'activer ou désactiver le système avec le switch.</p>
-<h2>7. Configuration et utilisation</h2>
-<ol>
-<li>Ouvrir Node-RED.</li>
-<li>Importer le fichier <a href="https://github.com/elaasahli85/proj_IOT/blob/main/flow.json"><code>flow.json</code></a> (menu ☰ → Import).</li>
-<li>Vérifier la configuration du broker MQTT (<code>broker.emqx.io</code>, port 1883).</li>
-<li>Vérifier les topics utilisés par les nœuds.</li>
-<li>Cliquer sur <strong>Deploy</strong>.</li>
-<li>Lancer le programme Arduino et vérifier la réception des mesures.</li>
-</ol>
-<p>Le dashboard est accessible à l'adresse <code>http://localhost:1880/ui</code>. Il nécessite la palette <code>node-red-dashboard</code>.</p>
-<p>Le broker public ne nécessite pas de configuration locale, mais les messages peuvent être lus par d'autres utilisateurs. Pour une utilisation réelle, il est préférable d'utiliser un broker privé avec authentification.</p>
 
 </body>
