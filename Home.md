@@ -1,57 +1,100 @@
-`<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>❤️ Home Trainer — Surveillance de la fréquence cardiaque</span></h1><p><strong><span>Un prototype embarqué associant Arduino, ECG, MQTT et Node-RED.</span></strong></p><p><span>&lt;!-- Remplacer le chemin ci-dessous par le lien réel de ta photo --&gt;</span></p><p><br></p><h2><span>🎯 Présentation du projet</span></h2><p><span>Ce projet vise à développer un module de surveillance de la fréquence cardiaque pouvant être intégré à un système de Home Trainer.</span></p><p><span>Le prototype acquiert un signal ECG, estime la fréquence cardiaque, transmet les données par MQTT et les visualise sur un dashboard Node-RED. Il permet également de commander une LED et de déclencher une alarme sonore selon les conditions configurées.</span></p><h2><span>⚙️ Fonctionnalités</span></h2>
-Fonctionnalité | Description
--- | --
-❤️ Mesure | Acquisition du signal ECG et estimation du BPM
-📈 Visualisation | Graphique de fréquence cardiaque sur Node-RED
-🔘 Commande | Prise en compte du bouton physique
-💡 Signalisation | LED clignotant selon le BPM
-🔔 Alarme | Buzzer commandé selon les seuils et l'état du système
-📡 Communication | Échanges via MQTT
+# Home Trainer : surveillance de la fréquence cardiaque
 
-<h2><span>🧩 Architecture du système</span></h2><p><span>Insérer ici le schéma général du projet.</span></p><h2><span>📚 Documentation</span></h2><ul><li><p><a href="https://chatgpt.com/c/Montage-electronique"><span>Montage électronique et composants</span></a></p></li><li><p><a href="https://chatgpt.com/c/Code-et-MQTT"><span>Programme Arduino et communication MQTT</span></a></p></li><li><p><a href="https://chatgpt.com/c/Node-RED"><span>Flow et dashboard Node-RED</span></a></p></li><li><p><a href="https://chatgpt.com/c/Tests-et-resultats"><span>Tests et résultats</span></a></p></li><li><p><a href="https://chatgpt.com/c/Integration-et-perspectives"><span>Intégration, limites et perspectives</span></a></p></li></ul><h2><span>🛠️ Technologies utilisées</span></h2><p><span>Arduino Uno R4 WiFi · ECG · MQTT · Node-RED · PlatformIO</span></p><div><hr></div><p><em><span>Projet pédagogique — module destiné à une éventuelle intégration dans le Home Trainer global.</span></em></p></body></html><!--EndFragment-->
-</body>
-</html># ❤️ Home Trainer — Surveillance de la fréquence cardiaque
+**Arduino Uno R4 WiFi · Capteur ECG · MQTT · Node-RED**
 
-**Un prototype embarqué associant Arduino, ECG, MQTT et Node-RED.**
+![Prototype](images/prototype.jpg)
 
-<!-- Remplacer le chemin ci-dessous par le lien réel de ta photo -->
-![Prototype complet du projet](images/prototype.jpg)
+*Figure 1 : Prototype de surveillance de la fréquence cardiaque*
 
-## 🎯 Présentation du projet
-
-Ce projet vise à développer un module de surveillance de la fréquence cardiaque pouvant être intégré à un système de Home Trainer.
-
-Le prototype acquiert un signal ECG, estime la fréquence cardiaque, transmet les données par MQTT et les visualise sur un dashboard Node-RED. Il permet également de commander une LED et de déclencher une alarme sonore selon les conditions configurées.
-
-## ⚙️ Fonctionnalités
-
-| Fonctionnalité | Description |
-|---|---|
-| ❤️ Mesure | Acquisition du signal ECG et estimation du BPM |
-| 📈 Visualisation | Graphique de fréquence cardiaque sur Node-RED |
-| 🔘 Commande | Prise en compte du bouton physique |
-| 💡 Signalisation | LED clignotant selon le BPM |
-| 🔔 Alarme | Buzzer commandé selon les seuils et l'état du système |
-| 📡 Communication | Échanges via MQTT |
-
-## 🧩 Architecture du système
-
-Insérer ici le schéma général du projet.
-
-## 📚 Documentation
-
-- [[Montage électronique et composants](https://chatgpt.com/c/Montage-electronique)](Montage-electronique)
-- [[Programme Arduino et communication MQTT](https://chatgpt.com/c/Code-et-MQTT)](Code-et-MQTT)
-- [[Flow et dashboard Node-RED](https://chatgpt.com/c/Node-RED)](Node-RED)
-- [[Tests et résultats](https://chatgpt.com/c/Tests-et-resultats)](Tests-et-resultats)
-- [[Intégration, limites et perspectives](https://chatgpt.com/c/Integration-et-perspectives)](Integration-et-perspectives)
-
-## 🛠️ Technologies utilisées
-
-Arduino Uno R4 WiFi · ECG · MQTT · Node-RED · PlatformIO
+> **Avertissement** : ce prototype est un démonstrateur pédagogique. Ce n'est pas un dispositif médical validé.
 
 ---
 
-*Projet pédagogique — module destiné à une éventuelle intégration dans le Home Trainer global.*`
+## 1. Introduction
+
+Ce projet consiste à développer un **prototype embarqué de surveillance de la fréquence cardiaque**, destiné à une future intégration dans un système de **Home Trainer**.
+
+Le système repose sur une carte **Arduino Uno R4 WiFi**, un **capteur ECG**, un **bouton physique**, une **LED** et un **buzzer**. Les données sont transmises par **MQTT** et visualisées sur **Node-RED**.
+
+### Fonctionnalités principales
+
+| Fonctionnalité | Description |
+|---|---|
+| Acquisition ECG | Lecture du signal et estimation de la fréquence cardiaque (BPM) |
+| Transmission MQTT | Envoi des données vers Node-RED |
+| Visualisation | Graphique de l'évolution du BPM |
+| Bouton physique | Activation / désactivation du système |
+| LED | Clignotement selon le BPM, commandé depuis Node-RED |
+| Alarme sonore | Buzzer si BPM < 50 ou BPM > 120, système activé |
+
+---
+
+## 2. Aperçu du projet
+
+| Étape | Rôle | Description |
+|---|---|---|
+| 1 | Acquisition et traitement | Arduino lit l'ECG, estime le BPM et surveille le bouton |
+| 2 | Communication | MQTT échange données et commandes |
+| 3 | Supervision | Node-RED affiche les mesures et transmet les commandes |
+
+### Architecture générale
+
+```
+ Capteur ECG ──► ┌──────────────┐  publie BPM + état  ┌─────────────┐      ┌────────────────┐
+ Bouton ───────► │   Arduino    │ ──────────────────► │ Broker MQTT │ ───► │ Node-RED       │
+                 │ Uno R4 WiFi  │ ◄────────────────── │             │ ◄─── │ (dashboard)    │
+ LED ◄────────── │              │  commandes LED/buzzer└─────────────┘      └────────────────┘
+ Buzzer ◄─────── └──────────────┘
+```
+
+### Fonctionnement général
+
+1. Le capteur ECG fournit un signal analogique lu par Arduino.
+2. Le programme détecte les battements et calcule le BPM.
+3. La valeur est publiée via MQTT et affichée sur le dashboard Node-RED.
+4. Le bouton physique active ou désactive le système.
+5. Si le système est activé et que le BPM sort des seuils, Node-RED envoie une commande MQTT qui déclenche le buzzer.
+6. La LED clignote selon le BPM transmis par Node-RED.
+
+### Logique d'alarme
+
+| Condition | Système activé | Système désactivé |
+|---|---|---|
+| BPM < 50 | Alarme | Aucune |
+| 50 ≤ BPM ≤ 120 | Normal | Normal |
+| BPM > 120 | Alarme | Aucune |
+
+---
+
+## 3. Navigation dans la documentation
+
+- Montage électronique : composants, câblage, schéma électrique
+- Programme Arduino : acquisition ECG, calcul du BPM, actionneurs
+- Communication MQTT : topics et échanges Arduino / Node-RED
+- Dashboard Node-RED : flow, graphique, alarmes
+- Tests et résultats : vérification des fonctionnalités
+- Intégration et perspectives : adaptation au Home Trainer global, limites, améliorations
+
+---
+
+## 4. Matériel et technologies
+
+| Composant | Rôle |
+|---|---|
+| Arduino Uno R4 WiFi | Microcontrôleur avec Wi-Fi intégré |
+| Capteur ECG | Acquisition du signal cardiaque |
+| Bouton physique | Activation / désactivation |
+| LED | Indicateur visuel du rythme |
+| Buzzer | Alarme sonore |
+
+| Technologie | Usage |
+|---|---|
+| Wi-Fi / MQTT | Communication réseau |
+| Node-RED | Traitement et dashboard |
+| PlatformIO | Développement et déploiement du firmware |
+
+---
+
+## 5. Objectif du projet
+
+Réaliser un module **fonctionnel, documenté et reproductible**, pouvant servir de base à l'intégration dans le projet global de Home Trainer.
