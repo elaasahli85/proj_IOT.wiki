@@ -1,3 +1,6 @@
+
+
+
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1><span>❤️ Home Trainer — Surveillance de la fréquence cardiaque</span></h1><p><strong><span>Développement d'un module embarqué utilisant Arduino, un capteur ECG, MQTT et Node-RED.</span></strong></p><p><span>&lt;p align="center"&gt;
