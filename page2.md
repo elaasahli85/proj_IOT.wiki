@@ -1,9 +1,5 @@
 # 🔌 Montage électronique
 
-*Home Trainer : surveillance de la fréquence cardiaque*
-
----
-
 ## 🎯 1. Vue d'ensemble
 
 Le montage électronique constitue la partie matérielle du système. Il associe un **capteur ECG**, une carte **Arduino Uno R4 WiFi** et des composants de signalisation (LED, buzzer, bouton) afin de mesurer la fréquence cardiaque et de réagir aux conditions définies dans le programme.
