@@ -70,20 +70,7 @@ Bouton  :  D7 ──► bouton ──► GND   (pull-up interne activée)
 2. **📊 Traitement et transmission :** l'Arduino estime la fréquence cardiaque en BPM et la transmet à Node-RED via MQTT.
 3. **💡 Signalisation lumineuse :** la LED clignote selon le BPM transmis par Node-RED.
 4. **🔊 Alarme :** le buzzer est déclenché si le BPM est inférieur à 50 ou supérieur à 120, lorsque le système est activé.
-5. **🎛️ Commande physique :** un appui sur le bouton-poussoir active ou désactive le système, et l'événement est transmis à Node-RED.
-
----
-
-## 🛡️ 6. Précautions de montage
-
-- Vérifier le câblage **avant** chaque mise sous tension.
-- Toujours placer une **résistance en série avec la LED**.
-- Le bouton est câblé entre `D7` et `GND` : un appui donne un niveau bas (logique inversée avec `INPUT_PULLUP`).
-- **Sécurité ECG :** alimenter le montage uniquement par USB (idéalement depuis un ordinateur portable sur batterie), jamais par un montage relié directement au secteur.
-- Respecter la tension d'alimentation du capteur (souvent 3,3 V).
-- Fixer les câbles pour qu'ils ne gênent pas les mouvements pendant l'utilisation du Home Trainer.
-- Ce prototype n'est **pas** un dispositif médical validé.
-
+5. **🎛️ Commande physique :** un appui sur le bouton-poussoir active ou désactive le système.
 ---
 
 
