@@ -64,8 +64,5 @@ arduino/ecg/alarm_enable | Node-RED → Arduino | Commande ON ou OFF du buzzer
 
 <p>Les valeurs sont transmises sous forme de texte dans les messages MQTT.</p>
 <h2>7. Code source</h2>
-<p>Le code complet est disponible dans le dépôt : <a href="https://github.com/elaasahli85/proj_IOT/blob/main/src/main.cpp"><code>src/main.cpp</code></a></p>
-<p>Les identifiants Wi-Fi sont stockés dans un fichier <code>secrets.h</code>, exclu du dépôt. Un fichier d'exemple sans mot de passe est fourni : <a href="https://github.com/elaasahli85/proj_IOT/blob/main/src/secrets.h.example"><code>secrets.h.example</code></a>.</p>
-<hr>
-<p><a href="https://claude.ai/chat/Home">Retour à l'accueil</a> · <a href="https://claude.ai/chat/Flow-Node-RED">Flow Node-RED</a></p></body></html><!--EndFragment-->
-</body>
+<p>Le code complet est disponible dans le dépôt : <a href="[https://github.com/elaasahli85/proj_IOT/blob/main/src/main.cpp"><code>src/main.cpp</code](https://github.com/elaasahli85/proj_IOT></a></p>
+
