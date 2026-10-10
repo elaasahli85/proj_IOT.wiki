@@ -55,6 +55,5 @@ return msg;
 </ol>
 <p>Le dashboard est accessible à l'adresse <code>http://localhost:1880/ui</code>. Il nécessite la palette <code>node-red-dashboard</code>.</p>
 <p>Le broker public ne nécessite pas de configuration locale, mais les messages peuvent être lus par d'autres utilisateurs. Pour une utilisation réelle, il est préférable d'utiliser un broker privé avec authentification.</p>
-<hr>
-<p><a href="https://claude.ai/chat/Home">Retour à l'accueil</a> · <a href="https://claude.ai/chat/Code-Arduino">Programme Arduino et MQTT</a></p></body></html><!--EndFragment-->
+
 </body>
