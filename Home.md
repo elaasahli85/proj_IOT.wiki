@@ -61,19 +61,8 @@ LED ◄──────────│              │ LED / buzzer  └─�
 Buzzer ◄───────└──────────────┘
 ```
 
----
 
-## 📚 4. Documentation technique
-
-- [🔌 Montage électronique et composants](Montage-electronique)
-- [💻 Programme Arduino et communication MQTT](Code-et-MQTT)
-- [📊 Flow et dashboard Node-RED](Node-RED)
-- [🧪 Tests et résultats](Tests-et-resultats)
-- [🚀 Intégration au Home Trainer et perspectives](Integration-et-perspectives)
-
----
-
-## 🛠️ 5. Technologies utilisées
+## 🛠️ 4. Technologies utilisées
 
 - **Carte embarquée :** Arduino Uno R4 WiFi
 - **Capteur :** module ECG
@@ -85,13 +74,13 @@ Buzzer ◄───────└──────────────┘
 
 ---
 
-## 🎓 6. Objectif pédagogique
+## 🎓 5. Objectif pédagogique
 
 Ce projet met en pratique le prototypage embarqué, l'acquisition de données physiologiques, la communication entre systèmes et la supervision à distance.
 
 ---
 
-## ⚠️ 7. Limites du prototype
+## ⚠️ 6. Limites du prototype
 
 Ce système est un démonstrateur expérimental réalisé dans un cadre pédagogique. La qualité des mesures dépend du capteur, du bruit présent dans le signal et de l'algorithme d'estimation du BPM.
 
