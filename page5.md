@@ -12,12 +12,6 @@ Le module électronique peut être placé à proximité du Home Trainer afin de 
 
 L’installation doit permettre de fixer les composants et les câbles sans gêner les mouvements de l’utilisateur.
 
-![Prototype électronique Home Trainer](https://github.com/user-attachments/assets/4a5764ce-4d2b-4296-93b4-10ac5cd85828)
-
-*Figure 1 — Prototype électronique. Ajouter une photo de l’installation sur le Home Trainer si cette intégration a été réalisée.*
-
-Si le module n’a pas encore été installé sur le Home Trainer, cette partie doit être présentée comme une intégration envisagée et non comme une réalisation terminée.
-
 ## 3. Limites du prototype
 
 ### Qualité du signal ECG
