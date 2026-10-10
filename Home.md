@@ -153,3 +153,12 @@ La fiabilité du calcul du BPM dépend de la qualité du signal ECG, du position
 
 Ce prototype n'est pas un dispositif médical validé et ne doit pas être utilisé pour établir un diagnostic.
 
+## 🎓 6. Bilan
+
+Ce projet permet de mettre en pratique l'acquisition de données physiologiques, la programmation embarquée, la communication MQTT et la supervision avec Node-RED.
+
+Il constitue une première étape vers l'intégration d'un système de suivi cardiaque au projet global Home Trainer.
+
+---
+
+*Projet pédagogique : cycle ingénieur ISIS.*
