@@ -26,7 +26,8 @@ Les données mesurées sont transmises à **Node-RED via MQTT**, ce qui permet l
 
 ## 📸 3. Photo du montage
 
-![Prototype électronique Home Trainer](https://github.com/user-attachments/assets/4a5764ce-4d2b-4296-93b4-10ac5cd85828)
+![Prototype électronique Home Trainer](https://github.com/elaasahli85/proj_IOT/blob/main/IMG_1221.jpeg)
+
 
 *Figure 1 : Vue générale du prototype électronique.*
 
