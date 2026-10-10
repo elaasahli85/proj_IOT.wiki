@@ -1,3 +1,5 @@
+
+
 `<html>
 <body>
 <!--StartFragment--><html><head></head><body><h1><span>Home Trainer — Surveillance de la fréquence cardiaque</span></h1><p><strong><span>Développement d'un module embarqué utilisant Arduino, un capteur ECG, MQTT et Node-RED.</span></strong></p><p><span>&lt;!-- <img width="750" height="500" alt="D18VMfgx-sti-3eecFb179HVxbLteGwbuwbwolO3PPCRTt_vEMb-owYXTcua1qpX-hkDHhhIpXQS4gBWzGtYbkHbnRB_yovGRXDqT_Kho_Q0FSrf4cWNOgelZQ3w2eb_9fuc-mqd9EVjCJFmU1YsRSZnMY-g69Yc554wv-Gw2X5B8xTcoNvQjvqx7bK3N4QP" src="https://github.com/user-attachments/assets/d0cbf098-3094-4912-bc91-6830e41a5316" /> --&gt;</span></p><h2><span>🎯 1. Présentation du projet</span></h2><p><span>Ce projet consiste à développer un prototype de surveillance de la fréquence cardiaque destiné à être intégré, à terme, au projet global de Home Trainer.</span></p><p><span>Le système repose sur une carte Arduino, un capteur ECG et plusieurs actionneurs. Les données acquises sont transmises via le protocole MQTT, puis visualisées sur une interface de supervision réalisée avec Node-RED.</span></p><p><span>Le prototype permet de suivre l'évolution de la fréquence cardiaque, d'interagir avec le système à l'aide d'un bouton physique, de commander une LED depuis le dashboard et de déclencher une alarme sonore lorsque les seuils définis sont dépassés et que le système est activé.</span></p><p><em><span>Figure 1 — Vue générale du prototype réalisé.</span></em></p><h2><span>⚙️ 2. Fonctionnalités principales</span></h2>
@@ -26,7 +28,8 @@ Le système repose sur une carte Arduino, un capteur ECG et plusieurs actionneur
 
 Le prototype permet de suivre l'évolution de la fréquence cardiaque, d'interagir avec le système à l'aide d'un bouton physique, de commander une LED depuis le dashboard et de déclencher une alarme sonore lorsque les seuils définis sont dépassés et que le système est activé.
 
-*Figure 1 — Vue générale du prototype réalisé.*
+
+<img width="750" height="514" alt="dDn58GSf1JVmiAhSMz6r5yw_PX8nDbbK8XZv8WT9mmDCyHg6GskBrmrqWk9ULPUBlAN-W-U1VZkqtzIhyxem1sMq1BKmPR3s7_uUN_1c5PfKbXuR--odXIVh_zwXl5g9sCRjsMY9VMeuu8YxdobL2DhX6wpErrzDPeayCWtKP0iak1QqG3MMrEAIXpt1EKx5" src="https://github.com/user-attachments/assets/4a5764ce-4d2b-4296-93b4-10ac5cd85828" />
 
 ## ⚙️ 2. Fonctionnalités principales
 
