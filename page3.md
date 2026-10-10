@@ -42,7 +42,6 @@ if (ecgValue &lt; ECG_THRESHOLD_LOW) {
 }
 </code></pre>
 <p>Le programme conserve les valeurs comprises entre 30 et 150 BPM. Si les électrodes sont détectées comme décrochées, ou si aucune mesure valide n'est obtenue pendant 3 secondes, le BPM est remis à zéro.</p>
-<p>Les seuils sont propres au montage utilisé et doivent être vérifiés pour tout autre capteur ou prototype.</p>
 <h2>4. Gestion du bouton</h2>
 <p>Le bouton est configuré en <code>INPUT_PULLUP</code> : l'appui correspond donc à un niveau logique bas.</p>
 <p>Un anti-rebond de 50 ms évite de détecter plusieurs appuis pour une seule pression. Lorsqu'un appui est confirmé, l'Arduino publie le message <code>PRESS</code> sur MQTT. Node-RED utilise cet événement pour changer l'état du système.</p>
