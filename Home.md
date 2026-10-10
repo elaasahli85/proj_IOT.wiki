@@ -6,8 +6,6 @@
 
 *Figure 1 : Présentation générale du projet Home Trainer.*
 
-> ⚠️ **Avertissement** : ce prototype est un démonstrateur pédagogique. Ce n'est pas un dispositif médical validé.
-
 ---
 
 ## 🎯 1. Présentation du projet
