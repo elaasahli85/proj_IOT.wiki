@@ -18,7 +18,8 @@ Communication | Échange de données et de commandes entre Arduino et Node-RED v
 
 **Développement d'un module embarqué utilisant Arduino, un capteur ECG, MQTT et Node-RED.**
 
-<!-- Ajouter ici une photo réelle du prototype -->
+<img width="4111" height="2400" alt="WrHYvHX86J3MGIa_f1Pm77lWNnsascZz7PRsz6XAGZMOyhi1ScX2caQ4xc5NrvPOeEClC_yYuNzUFUNy6mzAAdr913oViWwHyKoPwvffbal4MAuRbEImRsjvjl3brXKkAz3rJY0ognUf9ZzobvPrZcSm5XZudg_mhZU64x1s9csOboq_dT2EX1eMSDaKD8Rk" src="https://github.com/user-attachments/assets/ac621696-d283-4d90-8c52-f939a696956a" />
+
 
 ## 🎯 1. Présentation du projet
 
