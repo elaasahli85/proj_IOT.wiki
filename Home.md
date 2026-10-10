@@ -83,8 +83,6 @@ Les outils logiciels sont :
 
 La fiabilité du calcul du BPM dépend de la qualité du signal ECG, du positionnement des électrodes et des seuils utilisés dans le programme. La communication dépend également de la disponibilité du réseau Wi-Fi et du broker MQTT.
 
-Ce prototype n'est pas un dispositif médical validé et ne doit pas être utilisé pour établir un diagnostic.
-
 ---
 
 *Projet pédagogique : cycle ingénieur ISIS.*
