@@ -49,12 +49,8 @@ Plusieurs évolutions peuvent être envisagées :
 
 ## 5. Bilan personnel et technique
 
-Ce projet m’a permis de mettre en pratique la programmation embarquée, l’acquisition d’un signal physiologique et la communication entre plusieurs systèmes.
+Ce projet nous a permis de mettre en pratique la programmation embarquée, l’acquisition d’un signal physiologique et la communication entre plusieurs systèmes.
 
-J’ai également travaillé sur la transmission de données par MQTT, la création d’un dashboard Node-RED et la commande d’actionneurs à partir de mesures reçues.
+on a également travaillé sur la transmission de données par MQTT, la création d’un dashboard Node-RED et la commande d’actionneurs à partir de mesures reçues.
 
 Le prototype constitue une première étape. Des améliorations restent nécessaires pour renforcer la fiabilité de la mesure, l’ergonomie et la robustesse de la communication.
-
----
-
-[[Retour à l’accueil](https://chatgpt.com/c/Home)](Home) · [[Tests et résultats](https://chatgpt.com/c/Tests-et-resultats)](Tests-et-resultats)
