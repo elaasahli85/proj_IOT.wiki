@@ -41,8 +41,6 @@ return msg;
 </code></pre>
 <p>Extrait simplifié : la fonction complète met aussi à jour <code>bpm</code> à chaque nouveau message reçu.</p>
 <h2>6. Dashboard</h2>
-<p><img src="https://claude.ai/chat/images/dashboard.png" alt="Dashboard Node-RED"></p>
-<p><em>Figure 2 : Interface de supervision du système.</em></p>
 <p>Le dashboard affiche l'évolution du BPM (graphique), la cadence envoyée à la LED, l'état de l'alarme, et permet d'activer ou désactiver le système avec le switch.</p>
 
 </body>
