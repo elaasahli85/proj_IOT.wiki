@@ -6,9 +6,7 @@
 
 Ce projet consiste à développer un prototype de surveillance de la fréquence cardiaque à partir d'un capteur ECG. Une carte Arduino traite le signal et transmet les mesures à une interface Node-RED grâce au protocole MQTT.
 
-![Présentation du projet](https://raw.githubusercontent.com/elaasahli85/proj_IOT/main/presentation.jpg)
 
-*Figure 1 : Présentation du projet.*
 
 ---
 
@@ -33,7 +31,7 @@ Le système repose sur trois éléments principaux :
 2. **Broker MQTT :** assure l'échange des mesures et des commandes entre Arduino et Node-RED.
 3. **Node-RED :** affiche les données, mémorise l'état du système et gère la logique de l'alarme.
 
-En résumé, **Arduino mesure et exécute, tandis que Node-RED supervise et décide du déclenchement de l'alarme.**
+En résumé, **Arduino mesure et exécute, tandis que Node-RED supervise et décide du déclenchement de l'alarme et la led.**
 
 ```mermaid
 flowchart LR
@@ -86,12 +84,6 @@ Les outils logiciels sont :
 La fiabilité du calcul du BPM dépend de la qualité du signal ECG, du positionnement des électrodes et des seuils utilisés dans le programme. La communication dépend également de la disponibilité du réseau Wi-Fi et du broker MQTT.
 
 Ce prototype n'est pas un dispositif médical validé et ne doit pas être utilisé pour établir un diagnostic.
-
-## 🎓 6. Bilan
-
-Ce projet permet de mettre en pratique l'acquisition de données physiologiques, la programmation embarquée, la communication MQTT et la supervision avec Node-RED.
-
-Il constitue une première étape vers l'intégration d'un système de suivi cardiaque au projet global Home Trainer.
 
 ---
 
