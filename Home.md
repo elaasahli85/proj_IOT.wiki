@@ -153,5 +153,3 @@ La fiabilité du calcul du BPM dépend de la qualité du signal ECG, du position
 
 Ce prototype n'est pas un dispositif médical validé et ne doit pas être utilisé pour établir un diagnostic.
 
-
-*Projet pédagogique : cycle ingénieur ISIS.*
