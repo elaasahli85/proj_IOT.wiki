@@ -87,28 +87,19 @@
 
 <pre><code>mosquitto_pub -h broker.emqx.io -t "arduino/ecg/bpm" -m "130"</code></pre>
 
-<h2>3. Captures des résultats</h2>
+```html
+<section id="tests">
+    <h2>🎥 Démonstration du projet</h2>
 
-<p>
-    Voici une vidéo montrant le fonctionnement du moniteur
-    de fréquence cardiaque connecté.
-</p>
-
-<figure>
-    <video controls preload="metadata" width="640"
-           style="max-width: 100%; height: auto;">
+    <video controls width="100%" style="max-width: 800px; border-radius: 10px;">
         <source
             src="https://raw.githubusercontent.com/elaasahli85/proj_IOT/main/59a5aa7ff1d649eebaf8b4dc531533e4.mp4"
             type="video/mp4">
         Votre navigateur ne prend pas en charge la lecture vidéo.
-        <a href="https://github.com/elaasahli85/proj_IOT/blob/main/59a5aa7ff1d649eebaf8b4dc531533e4.mp4">
-            Voir la vidéo sur GitHub
-        </a>
     </video>
-    <figcaption>
-        Figure 1 : Visualisation des mesures pendant les essais.
-    </figcaption>
-</figure>
+</section>
+```
+
 
 <h2>4. Limites des tests</h2>
 <p>
