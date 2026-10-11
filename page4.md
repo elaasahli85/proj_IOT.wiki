@@ -42,7 +42,8 @@ return msg;
 <p>Extrait simplifié : la fonction complète met aussi à jour <code>bpm</code> à chaque nouveau message reçu.</p>
 <h2>6. Dashboard</h2>
 <p>Le dashboard affiche l'évolution du BPM (graphique), la cadence envoyée à la LED, l'état de l'alarme, et permet d'activer ou désactiver le système avec le switch.</p>
-![Prototype électronique Home Trainer](https://github.com/elaasahli85/proj_IOT/blob/main/dashboardImg.png)
+<p><img src="https://github.com/elaasahli85/proj_IOT/blob/main/dashboardImg.png" alt="Dashboard"></p>
+
 
 
 *Figure 2 : Interface de supervision du système.*
