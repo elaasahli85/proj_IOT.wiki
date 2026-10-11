@@ -7,10 +7,11 @@
 Ce projet consiste à développer un prototype de surveillance de la fréquence cardiaque à partir d'un capteur ECG. Une carte Arduino traite le signal et transmet les mesures à une interface Node-RED grâce au protocole MQTT.
 
 
-![Prototype électronique Home Trainer](https://github.com/elaasahli85/proj_IOT/blob/main/IMG_1221.jpeg)
+![Prototype électronique Home Trainer](https://github.com/elaasahli85/proj_IOT/blob/main/att.oeZKzNkjzfowhBvZtU-7TFiQyZJrVZtP-QDvpQkSJ7Q.jpeg)
 
 
-*Figure 1 : Vue générale du prototype électronique.*
+
+*Figure 1 : Vue générale du projet.*
 
 ---
 
