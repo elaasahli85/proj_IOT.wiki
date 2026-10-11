@@ -8,14 +8,14 @@
 
 Test | Condition | Résultat attendu | Résultat observé
 -- | -- | -- | --
-Acquisition ECG | Capteur correctement connecté | Signal analogique disponible | [à compléter]
-Affichage du BPM | Mesure valide | Valeur visible dans Node-RED | [à compléter]
-BPM inférieur à 50 | Système activé | Commande d'alarme ON, buzzer | [à compléter]
-BPM entre 50 et 120 | Système activé | Commande d'alarme OFF | [à compléter]
-BPM supérieur à 120 | Système activé | Commande d'alarme ON, buzzer | [à compléter]
-BPM hors seuils | Système désactivé | Pas d'alarme | [à compléter]
-Électrode décrochée | Déconnexion détectée par LO+ / LO− | BPM remis à zéro | [à compléter]
-Appui sur le bouton | Bouton pressé | État du switch du dashboard mis à jour | [à compléter]
+Acquisition ECG | Capteur correctement connecté | Signal analogique disponible | ✅
+Affichage du BPM | Mesure valide | Valeur visible dans Node-RED | ✅
+BPM inférieur à 50 | Système activé | Commande d'alarme ON, buzzer | ✅
+BPM entre 50 et 120 | Système activé | Commande d'alarme OFF | ✅
+BPM supérieur à 120 | Système activé | Commande d'alarme ON, buzzer | ✅
+BPM hors seuils | Système désactivé | Pas d'alarme | ✅
+Électrode décrochée | Déconnexion détectée par LO+ / LO− | BPM remis à zéro | ✅
+Appui sur le bouton | Bouton pressé | État du switch du dashboard mis à jour | ✅
 
 
 <p>Les seuils d'alarme sont vérifiés sans simuler de rythme anormal sur une personne, en envoyant des valeurs de test sur le topic du BPM, par exemple :</p>
@@ -41,14 +41,14 @@ Pour chaque essai, je regarde les données reçues dans Node-RED (graphique et f
 
 | Test | Condition | Résultat attendu | Résultat observé |
 |:--|:--|:--|:--|
-| Acquisition ECG | Capteur correctement connecté | Signal analogique disponible | [à compléter] |
-| Affichage du BPM | Mesure valide | Valeur visible dans Node-RED | [à compléter] |
-| BPM inférieur à 50 | Système activé | Commande d'alarme `ON`, buzzer | [à compléter] |
-| BPM entre 50 et 120 | Système activé | Commande d'alarme `OFF` | [à compléter] |
-| BPM supérieur à 120 | Système activé | Commande d'alarme `ON`, buzzer | [à compléter] |
-| BPM hors seuils | Système désactivé | Pas d'alarme | [à compléter] |
-| Électrode décrochée | Déconnexion détectée par `LO+` / `LO−` | BPM remis à zéro | [à compléter] |
-| Appui sur le bouton | Bouton pressé | État du switch du dashboard mis à jour | [à compléter] |
+| Acquisition ECG | Capteur correctement connecté | Signal analogique disponible | ✅ |
+| Affichage du BPM | Mesure valide | Valeur visible dans Node-RED | ✅ |
+| BPM inférieur à 50 | Système activé | Commande d'alarme `ON`, buzzer | ✅ |
+| BPM entre 50 et 120 | Système activé | Commande d'alarme `OFF` | ✅ |
+| BPM supérieur à 120 | Système activé | Commande d'alarme `ON`, buzzer | ✅ |
+| BPM hors seuils | Système désactivé | Pas d'alarme | ✅ |
+| Électrode décrochée | Déconnexion détectée par `LO+` / `LO−` | BPM remis à zéro | ✅ |
+| Appui sur le bouton | Bouton pressé | État du switch du dashboard mis à jour | ✅ |
 
 Les seuils d'alarme sont vérifiés sans simuler de rythme anormal sur une personne, en envoyant des valeurs de test sur le topic du BPM, par exemple :
 
