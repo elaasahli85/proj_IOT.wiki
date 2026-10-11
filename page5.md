@@ -21,12 +21,27 @@ Appui sur le bouton | Bouton pressé | État du switch du dashboard mis à jour 
 <p>Les seuils d'alarme sont vérifiés sans simuler de rythme anormal sur une personne, en envoyant des valeurs de test sur le topic du BPM, par exemple :</p>
 <pre><code class="language-bash">mosquitto_pub -h broker.emqx.io -t "arduino/ecg/bpm" -m "130"
 </code></pre>
+```html
 <h2>3. Captures des résultats</h2>
-<p>
 
-Voici une vidéo montrant le fonctionnement du moniteur de fréquence cardiaque connecté
-<p><em>Figure 1 : Visualisation des mesures pendant les essais. <video src="https://github.com/elaasahli85/proj_IOT/blob/main/59a5aa7ff1d649eebaf8b4dc531533e4.mp4" controls width="640"></video>
-</em></p>
+<p>
+  Voici une vidéo montrant le fonctionnement du moniteur
+  de fréquence cardiaque connecté.
+</p>
+
+<figure>
+  <video controls width="640" style="max-width: 100%;">
+    <source
+      src="https://raw.githubusercontent.com/elaasahli85/proj_IOT/main/59a5aa7ff1d649eebaf8b4dc531533e4.mp4"
+      type="video/mp4">
+    Votre navigateur ne prend pas en charge la lecture vidéo.
+  </video>
+  <figcaption>
+    Figure 1 : Visualisation des mesures pendant les essais.
+  </figcaption>
+</figure>
+```
+
 <h2>4. Limites des tests</h2>
 <p>La validation du fonctionnement logiciel ne démontre pas la précision du calcul du BPM. Une comparaison avec un appareil de référence serait nécessaire pour évaluer la précision de la mesure.</p>
 
