@@ -24,7 +24,7 @@ Appui sur le bouton | Bouton pressé | État du switch du dashboard mis à jour 
 <h2>3. Démonstration vidéo</h2>
 <p>https://github.com/user-attachments/assets/REMPLACER-PAR-LE-LIEN-GENERE</p>
 <p><em>Vidéo 1 : Démonstration du prototype.</em></p>
-<p>Si la vidéo ne s'affiche pas : <a href="https://github.com/elaasahli85/proj_IOT/blob/main/Viddd.mp4">▶️ ouvrir la vidéo</a></p>
+<p>Si la vidéo ne s'affiche pas : <a href="https://github.com/elaasahli85/proj_IOT/blob/main/59a5aa7ff1d649eebaf8b4dc531533e4.mp4">▶️ ouvrir la vidéo</a></p>
 <h2>4. Limites des tests</h2>
 <p>La validation du fonctionnement logiciel ne démontre pas la précision du calcul du BPM. Une comparaison avec un appareil de référence serait nécessaire pour évaluer la précision de la mesure.</p>
 
