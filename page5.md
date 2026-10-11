@@ -22,8 +22,11 @@ Appui sur le bouton | Bouton pressé | État du switch du dashboard mis à jour 
 <pre><code class="language-bash">mosquitto_pub -h broker.emqx.io -t "arduino/ecg/bpm" -m "130"
 </code></pre>
 <h2>3. Captures des résultats</h2>
-<p><img src="https://claude.ai/chat/images/demo-bpm.gif" alt="BPM en direct sur le dashboard"></p>
-<p><em>Figure 1 : Visualisation des mesures pendant les essais.</em></p>
+<p>
+
+Voici une vidéo montrant le fonctionnement du moniteur de fréquence cardiaque connecté
+<p><em>Figure 1 : Visualisation des mesures pendant les essais. <video src="https://github.com/elaasahli85/proj_IOT/blob/main/59a5aa7ff1d649eebaf8b4dc531533e4.mov" controls width="640"></video>
+</em></p>
 <h2>4. Limites des tests</h2>
 <p>La validation du fonctionnement logiciel ne démontre pas la précision du calcul du BPM. Une comparaison avec un appareil de référence serait nécessaire pour évaluer la précision de la mesure.</p>
 
