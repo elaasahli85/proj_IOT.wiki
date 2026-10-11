@@ -26,6 +26,5 @@ Appui sur le bouton | Bouton pressé | État du switch du dashboard mis à jour 
 <p><em>Figure 1 : Visualisation des mesures pendant les essais.</em></p>
 <h2>4. Limites des tests</h2>
 <p>La validation du fonctionnement logiciel ne démontre pas la précision du calcul du BPM. Une comparaison avec un appareil de référence serait nécessaire pour évaluer la précision de la mesure.</p>
-<hr>
-<p><a href="https://claude.ai/chat/Home">Retour à l'accueil</a> · <a href="https://claude.ai/chat/Integration-Ouverture-Critique">Intégration, ouverture, critique</a></p></body></html><!--EndFragment-->
+
 </body>
