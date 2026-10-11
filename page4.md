@@ -5,7 +5,7 @@
 <p>Node-RED assure la supervision du système. Il reçoit les mesures publiées par l'Arduino, met à jour le graphique et transmet les commandes destinées à la LED et au buzzer.</p>
 <p>Le flow gère aussi l'état du système (activé ou désactivé) à partir du switch du dashboard ou du bouton physique.</p>
 <h2>2. Flow Node-RED</h2>
-<p><img src="https://github.com/elaasahli85/proj_IOT/blob/main/dashboardImg.png" alt="Flow Node-RED"></p>
+<p><img src="https://github.com/elaasahli85/proj_IOT/blob/main/nodered.png" alt="Flow Node-RED"></p>
 <p><em>Figure 1 : Flow Node-RED du projet.</em></p>
 <h2>3. Fonctionnement des nœuds</h2>
 
